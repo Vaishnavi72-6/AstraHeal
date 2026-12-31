@@ -1,0 +1,1165 @@
+task,mode,output,expected,injected_faults,detected,recovered,correct,silent_corruption,executions,window,fault_probability
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,1,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,3739429525,3739429525,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1846089725,1846089725,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1817160100,1817160100,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1838007187,1838007187,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1757598998,1757598998,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1761656609,1761656609,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1799750008,1799750008,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1787063119,1787063119,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1641557106,1641557106,0,False,False,True,False,2,1,0.01
+Communication,CHECKPOINT,1612334661,1612334661,0,False,False,True,False,2,1,0.01
+Payload Processing,CHECKPOINT,97,97,0,False,False,True,False,2,1,0.01
+Payload Processing,CHECKPOINT,425,425,0,False,False,True,False,2,1,0.01
+Payload Processing,CHECKPOINT,753,753,1,True,True,True,False,3,1,0.01
+Payload Processing,CHECKPOINT,313,313,0,False,False,True,False,2,1,0.01
+Payload Processing,CHECKPOINT,385,385,0,False,False,True,False,2,1,0.01
+Diagnostic Logging,CHECKPOINT,3925383734,3925383734,0,False,False,True,False,2,1,0.01
+Diagnostic Logging,CHECKPOINT,659281052,659281052,0,False,False,True,False,2,1,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,2,0.01
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,350,350,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Power Management,DMR,450,450,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,2,0.01
+Thermal Control,DMR,75,75,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,934893719,934893719,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,914043552,914043552,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,876449017,876449017,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,905963214,905963214,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,816902219,816902219,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,829594236,829594236,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,859055141,859055141,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,855002642,855002642,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,967444783,967444783,0,False,False,True,False,2,2,0.01
+Communication,CHECKPOINT,946365208,946365208,0,False,False,True,False,2,2,0.01
+Payload Processing,CHECKPOINT,713,713,0,False,False,True,False,2,2,0.01
+Payload Processing,CHECKPOINT,465,465,0,False,False,True,False,2,2,0.01
+Payload Processing,CHECKPOINT,345,345,0,False,False,True,False,2,2,0.01
+Payload Processing,CHECKPOINT,673,673,0,False,False,True,False,2,2,0.01
+Payload Processing,CHECKPOINT,617,617,0,False,False,True,False,2,2,0.01
+Diagnostic Logging,CHECKPOINT,2183650509,2183650509,0,False,False,True,False,2,2,0.01
+Diagnostic Logging,CHECKPOINT,2230066726,2230066726,0,False,False,True,False,2,2,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,1,True,True,True,False,4,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,3,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,621606777,621606777,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,617520462,617520462,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,646456087,646456087,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,659179808,659179808,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,570777509,570777509,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,600257938,600257938,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,562138059,562138059,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,541319676,541319676,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,723494593,723494593,0,False,False,True,False,2,3,0.01
+Communication,CHECKPOINT,719178998,719178998,0,False,False,True,False,2,3,0.01
+Payload Processing,CHECKPOINT,305,305,0,False,False,True,False,2,3,0.01
+Payload Processing,CHECKPOINT,633,633,0,False,False,True,False,2,3,0.01
+Payload Processing,CHECKPOINT,769,769,0,False,False,True,False,2,3,0.01
+Payload Processing,CHECKPOINT,265,265,0,False,False,True,False,2,3,0.01
+Payload Processing,CHECKPOINT,593,593,0,False,False,True,False,2,3,0.01
+Diagnostic Logging,CHECKPOINT,2425516835,2425516835,0,False,False,True,False,2,3,0.01
+Diagnostic Logging,CHECKPOINT,2522460616,2522460616,0,False,False,True,False,2,3,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,400,400,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,240,240,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,80,80,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967216,4294967216,0,False,False,True,False,2,4,0.01
+Attitude Control,DMR,4294967056,4294967056,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,350,350,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Power Management,CHECKPOINT,450,450,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,4,0.01
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2645594140,2645594140,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2624780843,2624780843,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2654225522,2654225522,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2683711045,2683711045,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2595829952,2595829952,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2608550647,2608550647,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2570972334,2570972334,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2566882969,2566882969,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2476982692,2476982692,0,False,False,True,False,2,4,0.01
+Communication,CHECKPOINT,2455874451,2455874451,0,False,False,True,False,2,4,0.01
+Payload Processing,CHECKPOINT,921,921,0,False,False,True,False,2,4,0.01
+Payload Processing,CHECKPOINT,225,225,0,False,False,True,False,2,4,0.01
+Payload Processing,CHECKPOINT,553,553,0,False,False,True,False,2,4,0.01
+Payload Processing,CHECKPOINT,881,881,0,False,False,True,False,2,4,0.01
+Payload Processing,CHECKPOINT,185,185,0,False,False,True,False,2,4,0.01
+Diagnostic Logging,CHECKPOINT,674108486,674108486,0,False,False,True,False,2,4,0.01
+Diagnostic Logging,CHECKPOINT,786814637,786814637,0,False,False,True,False,2,4,0.01
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,2,True,True,True,False,4,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,80,80,1,True,True,True,False,3,5,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,1,True,True,True,False,4,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,1,True,True,True,False,4,5,0.25
+Power Management,DMR,450,450,2,True,True,True,False,4,5,0.25
+Power Management,DMR,450,450,1,True,True,True,False,4,5,0.25
+Power Management,DMR,,350,5,True,False,False,False,6,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,450,450,1,True,True,True,False,4,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,,450,4,True,False,False,False,6,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Power Management,DMR,350,350,1,True,True,True,False,4,5,0.25
+Power Management,DMR,350,350,0,False,False,True,False,2,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Power Management,DMR,450,450,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,75,75,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,4294967271,4294967271,1,True,True,True,False,4,5,0.25
+Thermal Control,DMR,75,75,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,75,75,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,75,75,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,4294967271,4294967271,0,False,False,True,False,2,5,0.25
+Thermal Control,DMR,75,75,1,True,True,True,False,4,5,0.25
+Communication,CHECKPOINT,6793381,6793381,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,27640466,27640466,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,65240267,65240267,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,35723004,35723004,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,124649593,124649593,1,True,True,True,False,3,5,0.25
+Communication,CHECKPOINT,111962702,111962702,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,82498583,82498583,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,86556192,86556192,1,True,True,True,False,3,5,0.25
+Communication,CHECKPOINT,242546973,242546973,0,False,False,True,False,2,5,0.25
+Communication,CHECKPOINT,263623466,263623466,1,True,True,True,False,3,5,0.25
+Payload Processing,CHECKPOINT,513,513,0,False,False,True,False,2,5,0.25
+Payload Processing,CHECKPOINT,841,841,1,True,True,True,False,3,5,0.25
+Payload Processing,CHECKPOINT,145,145,0,False,False,True,False,2,5,0.25
+Payload Processing,CHECKPOINT,473,473,0,False,False,True,False,2,5,0.25
+Payload Processing,CHECKPOINT,801,801,0,False,False,True,False,2,5,0.25
+Diagnostic Logging,CHECKPOINT,3053006079,3053006079,0,False,False,True,False,2,5,0.25
+Diagnostic Logging,CHECKPOINT,3006459412,3006459412,0,False,False,True,False,2,5,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,2,True,True,True,False,4,6,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,80,80,1,True,True,True,False,3,6,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,2,True,True,True,False,4,6,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,6,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,6,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,6,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,6,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,6,0.25
+Power Management,TMR,,350,2,True,False,False,False,3,6,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,6,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,6,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,6,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,6,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,6,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,1,True,True,True,False,3,6,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,6,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3101413312,3101413312,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3105465847,3105465847,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3143572398,3143572398,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3130880409,3130880409,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3218237212,3218237212,1,True,True,True,False,3,6,0.25
+Communication,CHECKPOINT,3188722987,3188722987,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3159798642,3159798642,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3180648773,3180648773,2,True,True,True,False,4,6,0.25
+Communication,CHECKPOINT,3066601080,3066601080,0,False,False,True,False,2,6,0.25
+Communication,CHECKPOINT,3070948431,3070948431,0,False,False,True,False,2,6,0.25
+Payload Processing,NONE,105,105,0,False,False,True,False,1,6,0.25
+Payload Processing,NONE,433,433,0,False,False,True,False,1,6,0.25
+Payload Processing,NONE,761,761,0,False,False,True,False,1,6,0.25
+Payload Processing,NONE,257,257,0,False,False,True,False,1,6,0.25
+Payload Processing,NONE,393,393,0,False,False,True,False,1,6,0.25
+Diagnostic Logging,CHECKPOINT,222645146,222645146,0,False,False,True,False,2,6,0.25
+Diagnostic Logging,CHECKPOINT,193890673,193890673,0,False,False,True,False,2,6,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,2,True,True,True,False,4,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,7,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,7,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,7,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,7,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,7,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,7,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,7,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,7,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,7,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,7,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,7,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,7,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,7,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,7,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,7,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,7,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,7,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,7,0.25
+Power Management,TMR,,350,2,True,False,False,False,3,7,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,7,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,7,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,1,True,True,True,False,3,7,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,1,True,True,True,False,3,7,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,7,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2859360302,2859360302,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2880178713,2880178713,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2850731072,2850731072,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2821250679,2821250679,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2909260018,2909260018,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2896536261,2896536261,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2934119580,2934119580,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2938205867,2938205867,2,True,True,True,False,4,7,0.25
+Communication,CHECKPOINT,2759668118,2759668118,0,False,False,True,False,2,7,0.25
+Communication,CHECKPOINT,2780781473,2780781473,1,True,True,True,False,3,7,0.25
+Payload Processing,NONE,721,721,0,False,False,True,False,1,7,0.25
+Payload Processing,NONE,409,409,0,False,False,True,False,1,7,0.25
+Payload Processing,NONE,4194657,353,1,False,False,False,True,1,7,0.25
+Payload Processing,NONE,681,681,0,False,False,True,False,1,7,0.25
+Payload Processing,NONE,561,561,0,False,False,True,False,1,7,0.25
+Diagnostic Logging,CHECKPOINT,535880820,535880820,0,False,False,True,False,2,7,0.25
+Diagnostic Logging,CHECKPOINT,423306911,423306911,0,False,False,True,False,2,7,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,240,240,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,8,0.25
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,8,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,8,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,8,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,8,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,8,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,8,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,8,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,8,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,8,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,8,0.25
+Power Management,TMR,350,350,1,True,True,True,False,3,8,0.25
+Power Management,TMR,,450,2,True,False,False,False,3,8,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,8,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,8,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,8,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,8,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,8,0.25
+Power Management,TMR,,350,2,True,False,False,False,3,8,0.25
+Power Management,TMR,350,350,0,False,False,True,False,3,8,0.25
+Power Management,TMR,450,450,0,False,False,True,False,3,8,0.25
+Power Management,TMR,450,450,1,True,True,True,False,3,8,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,1,True,True,True,False,3,8,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,1,True,True,True,False,3,8,0.25
+Thermal Control,CHECKPOINT,75,75,1,True,True,True,False,3,8,0.25
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,8,0.25
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,315754315,315754315,1,True,True,True,False,3,8,0.25
+Communication,CHECKPOINT,319843708,319843708,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,290902821,290902821,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,278182162,278182162,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,366718871,366718871,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,337233312,337233312,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,375356409,375356409,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,396169678,396169678,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,482432755,482432755,0,False,False,True,False,2,8,0.25
+Communication,CHECKPOINT,486751428,486751428,0,False,False,True,False,2,8,0.25
+Payload Processing,NONE,313,313,0,False,False,True,False,1,8,0.25
+Payload Processing,NONE,641,641,0,False,False,True,False,1,8,0.25
+Payload Processing,NONE,713,713,0,False,False,True,False,1,8,0.25
+Payload Processing,NONE,8465,273,1,False,False,False,True,1,8,0.25
+Payload Processing,NONE,601,601,0,False,False,True,False,1,8,0.25
+Diagnostic Logging,CHECKPOINT,2806809361,2806809361,0,False,False,True,False,2,8,0.25
+Diagnostic Logging,CHECKPOINT,2709996026,2709996026,2,True,True,True,False,4,8,0.25
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,1,True,True,True,False,3,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,9,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,,450,2,True,False,False,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,9,0.05
+Power Management,TMR,450,450,1,True,True,True,False,3,9,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,9,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,75,75,1,True,True,True,False,3,9,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,9,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1253119773,1253119773,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1265859882,1265859882,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1228260211,1228260211,1,True,True,True,False,3,9,0.05
+Communication,CHECKPOINT,1224190276,1224190276,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1303953345,1303953345,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1283118582,1283118582,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1312582575,1312582575,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1342046616,1342046616,0,False,False,True,False,2,9,0.05
+Communication,CHECKPOINT,1151485605,1151485605,1,True,True,True,False,3,9,0.05
+Communication,CHECKPOINT,1163930770,1163930770,0,False,False,True,False,2,9,0.05
+Payload Processing,NONE,2098017,865,1,False,False,False,True,1,9,0.05
+Payload Processing,NONE,233,233,0,False,False,True,False,1,9,0.05
+Payload Processing,NONE,561,561,0,False,False,True,False,1,9,0.05
+Payload Processing,NONE,889,889,0,False,False,True,False,1,9,0.05
+Payload Processing,NONE,193,193,0,False,False,True,False,1,9,0.05
+Diagnostic Logging,CHECKPOINT,4281307975,4281307975,0,False,False,True,False,2,9,0.05
+Diagnostic Logging,CHECKPOINT,4192489900,4192489900,0,False,False,True,False,2,9,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,2,True,True,True,False,4,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,1,True,True,True,False,3,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,10,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,1,True,True,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,10,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,10,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4060967032,4060967032,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4090436175,4090436175,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4052329494,4052329494,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4031499809,4031499809,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4110735524,4110735524,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4106662547,4106662547,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4135587018,4135587018,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4148324093,4148324093,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4229833152,4229833152,0,False,False,True,False,2,10,0.05
+Communication,CHECKPOINT,4259073015,4259073015,1,True,True,True,False,3,10,0.05
+Payload Processing,NONE,521,521,0,False,False,True,False,1,10,0.05
+Payload Processing,NONE,849,849,0,False,False,True,False,1,10,0.05
+Payload Processing,NONE,153,153,0,False,False,True,False,1,10,0.05
+Payload Processing,NONE,481,481,0,False,False,True,False,1,10,0.05
+Payload Processing,NONE,809,809,0,False,False,True,False,1,10,0.05
+Diagnostic Logging,CHECKPOINT,1200878626,1200878626,0,False,False,True,False,2,10,0.05
+Diagnostic Logging,CHECKPOINT,1096300233,1096300233,1,True,True,True,False,3,10,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,1,True,True,True,False,3,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,1,True,True,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,11,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,11,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,11,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2592563358,2592563358,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2604993193,2604993193,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2567156976,2567156976,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2562842311,2562842311,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2643380290,2643380290,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2622268021,2622268021,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2651462700,2651462700,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2680714779,2680714779,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2492739878,2492739878,0,False,False,True,False,2,11,0.05
+Communication,CHECKPOINT,2505464593,2505464593,0,False,False,True,False,2,11,0.05
+Payload Processing,NONE,113,113,0,False,False,True,False,1,11,0.05
+Payload Processing,NONE,441,441,0,False,False,True,False,1,11,0.05
+Payload Processing,NONE,769,769,0,False,False,True,False,1,11,0.05
+Payload Processing,NONE,201,201,0,False,False,True,False,1,11,0.05
+Payload Processing,NONE,401,401,0,False,False,True,False,1,11,0.05
+Diagnostic Logging,CHECKPOINT,294405872,294405872,0,False,False,True,False,2,11,0.05
+Diagnostic Logging,CHECKPOINT,390562843,390562843,0,False,False,True,False,2,11,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,400,400,1,True,True,True,False,3,12,0.05
+Attitude Control,CHECKPOINT,240,240,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,80,80,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967216,4294967216,0,False,False,True,False,2,12,0.05
+Attitude Control,CHECKPOINT,4294967056,4294967056,0,False,False,True,False,2,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,1,True,True,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,1,True,True,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,350,350,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,0,False,False,True,False,3,12,0.05
+Power Management,TMR,450,450,1,True,True,True,False,3,12,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,4294967271,4294967271,0,False,False,True,False,2,12,0.05
+Thermal Control,CHECKPOINT,75,75,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,574294011,574294011,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,603549132,603549132,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,566219669,566219669,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,545110434,545110434,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,624078631,624078631,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,619758864,619758864,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,649493321,649493321,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,661918078,661918078,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,740841027,740841027,0,False,False,True,False,2,12,0.05
+Communication,CHECKPOINT,770325620,770325620,0,False,False,True,False,2,12,0.05
+Payload Processing,NONE,729,729,0,False,False,True,False,1,12,0.05
+Payload Processing,NONE,353,353,0,False,False,True,False,1,12,0.05
+Payload Processing,NONE,361,361,0,False,False,True,False,1,12,0.05
+Payload Processing,NONE,689,689,0,False,False,True,False,1,12,0.05
+Payload Processing,NONE,505,505,0,False,False,True,False,1,12,0.05
+Diagnostic Logging,CHECKPOINT,2838503829,2838503829,0,False,False,True,False,2,12,0.05
+Diagnostic Logging,CHECKPOINT,2952520574,2952520574,0,False,False,True,False,2,12,0.05

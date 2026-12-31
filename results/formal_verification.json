@@ -1,0 +1,50 @@
+{
+    "proofs": [
+        {
+            "property": "TMR single-fault tolerance",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        },
+        {
+            "property": "DMR single-fault detection",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        },
+        {
+            "property": "Bounded recovery attempts",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        },
+        {
+            "property": "Failed recovery enters safe mode",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        },
+        {
+            "property": "Safe-mode persistence",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        },
+        {
+            "property": "Resource constraint consistency",
+            "status": "unsat",
+            "verified": true,
+            "counterexample": null
+        }
+    ],
+    "counterexample": {
+        "counterexample_found": true,
+        "correct": 150,
+        "replicas": [
+            0,
+            0,
+            150
+        ],
+        "voted_output": 0
+    }
+}
