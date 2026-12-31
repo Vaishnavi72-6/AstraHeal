@@ -1,0 +1,262 @@
+{
+    "NORMAL": {
+        "risk": {
+            "Attitude Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Power Management": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Thermal Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Communication": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Payload Processing": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Diagnostic Logging": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            }
+        },
+        "optimization": {
+            "status": "OPTIMAL",
+            "configuration": {
+                "Attitude Control": "CHECKPOINT",
+                "Power Management": "DMR",
+                "Thermal Control": "DMR",
+                "Communication": "CHECKPOINT",
+                "Payload Processing": "CHECKPOINT",
+                "Diagnostic Logging": "CHECKPOINT"
+            },
+            "utility": 805,
+            "cpu_percent": 93.4,
+            "memory_bytes": 2048,
+            "energy_units": 90.05,
+            "deadline_misses": 0,
+            "hyperperiod_ms": 1000,
+            "rejected_configurations": 0
+        }
+    },
+    "ATTITUDE_FAULT_BURST": {
+        "risk": {
+            "Attitude Control": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Power Management": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Thermal Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Communication": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Payload Processing": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Diagnostic Logging": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            }
+        },
+        "optimization": {
+            "status": "OPTIMAL",
+            "configuration": {
+                "Attitude Control": "DMR",
+                "Power Management": "CHECKPOINT",
+                "Thermal Control": "CHECKPOINT",
+                "Communication": "CHECKPOINT",
+                "Payload Processing": "CHECKPOINT",
+                "Diagnostic Logging": "CHECKPOINT"
+            },
+            "utility": 3055,
+            "cpu_percent": 94.4,
+            "memory_bytes": 1792,
+            "energy_units": 91.75,
+            "deadline_misses": 0,
+            "hyperperiod_ms": 1000,
+            "rejected_configurations": 0
+        }
+    },
+    "POWER_FAULT_BURST": {
+        "risk": {
+            "Attitude Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Power Management": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Thermal Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Communication": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Payload Processing": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Diagnostic Logging": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            }
+        },
+        "optimization": {
+            "status": "OPTIMAL",
+            "configuration": {
+                "Attitude Control": "CHECKPOINT",
+                "Power Management": "TMR",
+                "Thermal Control": "CHECKPOINT",
+                "Communication": "CHECKPOINT",
+                "Payload Processing": "NONE",
+                "Diagnostic Logging": "CHECKPOINT"
+            },
+            "utility": 4185,
+            "cpu_percent": 94.4,
+            "memory_bytes": 1792,
+            "energy_units": 91.0,
+            "deadline_misses": 0,
+            "hyperperiod_ms": 1000,
+            "rejected_configurations": 0
+        }
+    },
+    "PAYLOAD_FAULT_BURST": {
+        "risk": {
+            "Attitude Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Power Management": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Thermal Control": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Communication": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            },
+            "Payload Processing": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Diagnostic Logging": {
+                "estimate": 0.0,
+                "weight": 1,
+                "level": "NORMAL"
+            }
+        },
+        "optimization": {
+            "status": "OPTIMAL",
+            "configuration": {
+                "Attitude Control": "NONE",
+                "Power Management": "NONE",
+                "Thermal Control": "NONE",
+                "Communication": "NONE",
+                "Payload Processing": "TMR",
+                "Diagnostic Logging": "NONE"
+            },
+            "utility": 1900,
+            "cpu_percent": 95.0,
+            "memory_bytes": 768,
+            "energy_units": 95.0,
+            "deadline_misses": 0,
+            "hyperperiod_ms": 1000,
+            "rejected_configurations": 0
+        }
+    },
+    "RADIATION_STORM": {
+        "risk": {
+            "Attitude Control": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Power Management": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Thermal Control": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Communication": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Payload Processing": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            },
+            "Diagnostic Logging": {
+                "estimate": 4.5,
+                "weight": 10,
+                "level": "SEVERE"
+            }
+        },
+        "optimization": {
+            "status": "OPTIMAL",
+            "configuration": {
+                "Attitude Control": "CHECKPOINT",
+                "Power Management": "DMR",
+                "Thermal Control": "DMR",
+                "Communication": "CHECKPOINT",
+                "Payload Processing": "CHECKPOINT",
+                "Diagnostic Logging": "CHECKPOINT"
+            },
+            "utility": 8050,
+            "cpu_percent": 93.4,
+            "memory_bytes": 2048,
+            "energy_units": 90.05,
+            "deadline_misses": 0,
+            "hyperperiod_ms": 1000,
+            "rejected_configurations": 0
+        }
+    }
+}
