@@ -21,7 +21,7 @@ FLAGS=(
     -Iembedded/include
 )
 
-for module in astraheal secded protected_memory
+for module in astraheal secded protected_memory controller mission
 do
     arm-none-eabi-gcc \
         "${FLAGS[@]}" \
@@ -33,7 +33,9 @@ arm-none-eabi-ar rcs \
     build-arm/libastraheal_arm.a \
     build-arm/astraheal.o \
     build-arm/secded.o \
-    build-arm/protected_memory.o
+    build-arm/protected_memory.o \
+    build-arm/controller.o \
+    build-arm/mission.o
 
 echo "===== ARM CORTEX-M4 BUILD COMPLETE ====="
 

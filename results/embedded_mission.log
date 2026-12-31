@@ -1,0 +1,122 @@
+===== ASTRAHEAL AUTONOMOUS RTOS =====
+[Attitude] cycle=5 mode=DMR next=DMR output=360 status=RECOVERED
+[Attitude] cycle=6 mode=DMR next=TMR output=352 status=RECOVERED
+[Attitude] cycle=7 mode=TMR next=TMR output=344 status=RECOVERED
+[Attitude] cycle=8 mode=TMR next=TMR output=336 status=RECOVERED
+[Attitude] cycle=9 mode=TMR next=TMR output=328 status=RECOVERED
+[Attitude] cycle=10 mode=TMR next=TMR output=320 status=RECOVERED
+[Power] cycle=5 mode=DMR next=DMR output=350 status=RECOVERED
+[Power] cycle=6 mode=DMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=17 mode=TMR next=DMR output=264 status=NORMAL
+[Power] cycle=7 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=8 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=9 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=10 mode=TMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=25 mode=DMR next=DMR output=200 status=RECOVERED
+[Thermal] cycle=5 mode=CHECKPOINT next=DMR output=0 status=RECOVERED
+[Communication] cycle=5 mode=CHECKPOINT next=DMR output=2993648193 status=RECOVERED
+[Attitude] cycle=26 mode=DMR next=TMR output=192 status=RECOVERED
+[Attitude] cycle=27 mode=TMR next=TMR output=184 status=RECOVERED
+[Attitude] cycle=28 mode=TMR next=TMR output=176 status=RECOVERED
+[Attitude] cycle=29 mode=TMR next=TMR output=168 status=RECOVERED
+[Attitude] cycle=30 mode=TMR next=TMR output=160 status=RECOVERED
+[Thermal] cycle=6 mode=DMR next=DMR output=5 status=RECOVERED
+[Communication] cycle=6 mode=DMR next=DMR output=272025618 status=RECOVERED
+[Thermal] cycle=7 mode=DMR next=TMR output=10 status=RECOVERED
+[Communication] cycle=7 mode=DMR next=TMR output=4143858147 status=RECOVERED
+[Attitude] cycle=37 mode=TMR next=DMR output=104 status=NORMAL
+[Thermal] cycle=8 mode=TMR next=TMR output=15 status=RECOVERED
+[Communication] cycle=8 mode=TMR next=TMR output=1421991868 status=RECOVERED
+[Power] cycle=17 mode=TMR next=DMR output=350 status=NORMAL
+[Attitude] cycle=45 mode=DMR next=DMR output=40 status=RECOVERED
+[Thermal] cycle=9 mode=TMR next=TMR output=20 status=RECOVERED
+[Communication] cycle=9 mode=TMR next=TMR output=713643277 status=RECOVERED
+[Attitude] cycle=46 mode=DMR next=TMR output=32 status=RECOVERED
+[Attitude] cycle=47 mode=TMR next=TMR output=24 status=RECOVERED
+[Attitude] cycle=48 mode=TMR next=TMR output=16 status=RECOVERED
+[Attitude] cycle=49 mode=TMR next=TMR output=8 status=RECOVERED
+[Attitude] cycle=50 mode=TMR next=TMR output=0 status=RECOVERED
+[Thermal] cycle=10 mode=TMR next=TMR output=25 status=RECOVERED
+[Communication] cycle=10 mode=TMR next=TMR output=2337329886 status=RECOVERED
+[Payload] cycle=5 mode=CHECKPOINT next=CHECKPOINT output=182 status=RECOVERED
+[Attitude] cycle=57 mode=TMR next=DMR output=4294967240 status=NORMAL
+[Payload] cycle=6 mode=CHECKPOINT next=DMR output=199 status=RECOVERED
+[Power] cycle=25 mode=DMR next=DMR output=350 status=RECOVERED
+[Power] cycle=26 mode=DMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=65 mode=DMR next=DMR output=4294967176 status=RECOVERED
+[Attitude] cycle=66 mode=DMR next=TMR output=4294967168 status=RECOVERED
+[Attitude] cycle=67 mode=TMR next=TMR output=4294967160 status=RECOVERED
+[Power] cycle=27 mode=TMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=68 mode=TMR next=TMR output=4294967152 status=RECOVERED
+[Attitude] cycle=69 mode=TMR next=TMR output=4294967144 status=RECOVERED
+[Power] cycle=28 mode=TMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=70 mode=TMR next=TMR output=4294967136 status=RECOVERED
+[Payload] cycle=7 mode=DMR next=DMR output=216 status=RECOVERED
+[Power] cycle=29 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=30 mode=TMR next=TMR output=350 status=RECOVERED
+[Thermal] cycle=15 mode=TMR next=DMR output=50 status=NORMAL
+[Communication] cycle=15 mode=TMR next=DMR output=3761910635 status=NORMAL
+[Attitude] cycle=77 mode=TMR next=DMR output=4294967080 status=NORMAL
+[Payload] cycle=8 mode=DMR next=TMR output=233 status=RECOVERED
+[Attitude] cycle=85 mode=DMR next=DMR output=4294967016 status=RECOVERED
+[Attitude] cycle=86 mode=DMR next=TMR output=4294967008 status=RECOVERED
+[Attitude] cycle=87 mode=TMR next=TMR output=4294967000 status=RECOVERED
+[Attitude] cycle=88 mode=TMR next=TMR output=4294966992 status=RECOVERED
+[Attitude] cycle=89 mode=TMR next=TMR output=4294966984 status=RECOVERED
+[Attitude] cycle=90 mode=TMR next=TMR output=4294966976 status=RECOVERED
+[Payload] cycle=9 mode=TMR next=TMR output=250 status=RECOVERED
+[Power] cycle=37 mode=TMR next=DMR output=350 status=NORMAL
+[Thermal] cycle=19 mode=DMR next=CHECKPOINT output=70 status=NORMAL
+[Communication] cycle=19 mode=DMR next=CHECKPOINT output=459545111 status=NORMAL
+[Attitude] cycle=97 mode=TMR next=DMR output=4294966920 status=NORMAL
+[Payload] cycle=10 mode=TMR next=TMR output=267 status=RECOVERED
+[Attitude] cycle=105 mode=DMR next=DMR output=360 status=RECOVERED
+[Attitude] cycle=106 mode=DMR next=TMR output=352 status=RECOVERED
+[Attitude] cycle=107 mode=TMR next=TMR output=344 status=RECOVERED
+[Attitude] cycle=108 mode=TMR next=TMR output=336 status=RECOVERED
+[Attitude] cycle=109 mode=TMR next=TMR output=328 status=RECOVERED
+[Attitude] cycle=110 mode=TMR next=TMR output=320 status=RECOVERED
+[Power] cycle=45 mode=DMR next=DMR output=350 status=RECOVERED
+[Power] cycle=46 mode=DMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=117 mode=TMR next=DMR output=264 status=NORMAL
+[Power] cycle=47 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=48 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=49 mode=TMR next=TMR output=350 status=RECOVERED
+[Power] cycle=50 mode=TMR next=TMR output=350 status=RECOVERED
+[Attitude] cycle=125 mode=DMR next=DMR output=200 status=RECOVERED
+[Thermal] cycle=25 mode=CHECKPOINT next=DMR output=100 status=RECOVERED
+[Communication] cycle=25 mode=CHECKPOINT next=DMR output=3591434365 status=RECOVERED
+[Attitude] cycle=126 mode=DMR next=TMR output=192 status=RECOVERED
+[Attitude] cycle=127 mode=TMR next=TMR output=184 status=RECOVERED
+[Attitude] cycle=128 mode=TMR next=TMR output=176 status=RECOVERED
+[Attitude] cycle=129 mode=TMR next=TMR output=168 status=RECOVERED
+[Attitude] cycle=130 mode=TMR next=TMR output=160 status=RECOVERED
+[Thermal] cycle=26 mode=DMR next=DMR output=105 status=RECOVERED
+[Communication] cycle=26 mode=DMR next=DMR output=3034073550 status=RECOVERED
+[Payload] cycle=13 mode=TMR next=DMR output=318 status=NORMAL
+[Thermal] cycle=27 mode=DMR next=TMR output=110 status=RECOVERED
+[Communication] cycle=27 mode=DMR next=TMR output=178505631 status=RECOVERED
+[Attitude] cycle=137 mode=TMR next=DMR output=104 status=NORMAL
+[Thermal] cycle=28 mode=TMR next=TMR output=115 status=RECOVERED
+[Communication] cycle=28 mode=TMR next=TMR output=3949682024 status=RECOVERED
+[Power] cycle=57 mode=TMR next=DMR output=350 status=NORMAL
+[Attitude] cycle=145 mode=DMR next=DMR output=40 status=RECOVERED
+[Thermal] cycle=29 mode=TMR next=TMR output=120 status=RECOVERED
+[Communication] cycle=29 mode=TMR next=TMR output=1228069689 status=RECOVERED
+[Attitude] cycle=146 mode=DMR next=TMR output=32 status=RECOVERED
+[Attitude] cycle=147 mode=TMR next=TMR output=24 status=RECOVERED
+[Attitude] cycle=148 mode=TMR next=TMR output=16 status=RECOVERED
+[Attitude] cycle=149 mode=TMR next=TMR output=8 status=RECOVERED
+
+===== MISSION SUMMARY =====
+Attitude jobs=150 faults=47 recoveries=47 failures=0
+Power jobs=60 faults=18 recoveries=18 failures=0
+Thermal jobs=30 faults=11 recoveries=11 failures=0
+Communication jobs=30 faults=11 recoveries=11 failures=0
+Payload jobs=15 faults=6 recoveries=6 failures=0
+Diagnostics jobs=6 faults=0 recoveries=0 failures=0
+System mode: 0
+Total detected faults: 93
+Total recoveries: 93
+Total failures: 0
+===== MISSION COMPLETE =====

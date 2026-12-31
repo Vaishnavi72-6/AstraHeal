@@ -16,8 +16,8 @@
 #define configMAX_TASK_NAME_LEN               24
 #define configUSE_16_BIT_TICKS                0
 
-#define configSUPPORT_STATIC_ALLOCATION       0
-#define configSUPPORT_DYNAMIC_ALLOCATION      1
+#define configSUPPORT_STATIC_ALLOCATION 1
+#define configSUPPORT_DYNAMIC_ALLOCATION 0
 #define configTOTAL_HEAP_SIZE                 (1024 * 1024)
 
 #define configUSE_MUTEXES                     1

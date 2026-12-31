@@ -55,7 +55,6 @@ if(ASTRAHEAL_FREERTOS)
     )
 
     set(FREERTOS_PORT GCC_POSIX CACHE STRING "" FORCE)
-    set(FREERTOS_HEAP 4 CACHE STRING "" FORCE)
 
     add_subdirectory(
         third_party/FreeRTOS-Kernel
@@ -113,4 +112,26 @@ target_link_libraries(astraheal_memory_tests PRIVATE
 add_test(
     NAME embedded_protected_memory
     COMMAND astraheal_memory_tests
+)
+
+target_sources(astraheal PRIVATE
+    src/controller.c
+    src/mission.c
+)
+
+add_executable(astraheal_controller_tests
+    tests/test_controller.c
+)
+
+target_compile_options(astraheal_controller_tests PRIVATE
+    -UNDEBUG
+)
+
+target_link_libraries(astraheal_controller_tests PRIVATE
+    astraheal
+)
+
+add_test(
+    NAME embedded_autonomous_controller
+    COMMAND astraheal_controller_tests
 )
