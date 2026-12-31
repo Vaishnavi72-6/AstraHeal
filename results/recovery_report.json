@@ -1,0 +1,57 @@
+[
+    {
+        "recovery_id": 0,
+        "report_id": 0,
+        "component": "CPU_STATE",
+        "strategy": "VERIFY_OR_ROLLBACK",
+        "success": true,
+        "attempts": 1,
+        "latency_us": 290.35,
+        "system_mode": "NORMAL",
+        "error": ""
+    },
+    {
+        "recovery_id": 1,
+        "report_id": 1,
+        "component": "0x1000",
+        "strategy": "RESTORE_MEMORY",
+        "success": true,
+        "attempts": 1,
+        "latency_us": 112.283,
+        "system_mode": "NORMAL",
+        "error": ""
+    },
+    {
+        "recovery_id": 2,
+        "report_id": 2,
+        "component": "CPU_STATE",
+        "strategy": "VERIFY_OR_ROLLBACK",
+        "success": true,
+        "attempts": 1,
+        "latency_us": 23.493,
+        "system_mode": "NORMAL",
+        "error": ""
+    },
+    {
+        "recovery_id": 3,
+        "report_id": 3,
+        "component": "Power Management",
+        "strategy": "RESTART_TASK",
+        "success": true,
+        "attempts": 1,
+        "latency_us": 10.558,
+        "system_mode": "NORMAL",
+        "error": ""
+    },
+    {
+        "recovery_id": 4,
+        "report_id": 4,
+        "component": "UNKNOWN_COMPONENT",
+        "strategy": "ROLLBACK",
+        "success": false,
+        "attempts": 2,
+        "latency_us": 12.753,
+        "system_mode": "SAFE_MODE",
+        "error": "No valid checkpoint for UNKNOWN_COMPONENT"
+    }
+]
