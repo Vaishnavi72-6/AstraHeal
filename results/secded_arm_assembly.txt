@@ -1,0 +1,180 @@
+
+build-arm/secded.o:     file format elf32-littlearm
+
+
+Disassembly of section .text.ah_ecc_encode:
+
+00000000 <ah_ecc_encode>:
+   0:	2200      	movs	r2, #0
+   2:	2301      	movs	r3, #1
+   4:	b5f0      	push	{r4, r5, r6, r7, lr}
+   6:	4611      	mov	r1, r2
+   8:	4606      	mov	r6, r0
+   a:	461f      	mov	r7, r3
+   c:	4610      	mov	r0, r2
+   e:	1e5d      	subs	r5, r3, #1
+  10:	421d      	tst	r5, r3
+  12:	d012      	beq.n	3a <ah_ecc_encode+0x3a>
+  14:	fa26 f402 	lsr.w	r4, r6, r2
+  18:	07e4      	lsls	r4, r4, #31
+  1a:	d50d      	bpl.n	38 <ah_ecc_encode+0x38>
+  1c:	f1c5 0c20 	rsb	ip, r5, #32
+  20:	f1a3 0421 	sub.w	r4, r3, #33	; 0x21
+  24:	fa07 f404 	lsl.w	r4, r7, r4
+  28:	fa27 fc0c 	lsr.w	ip, r7, ip
+  2c:	ea44 040c 	orr.w	r4, r4, ip
+  30:	fa07 f505 	lsl.w	r5, r7, r5
+  34:	4328      	orrs	r0, r5
+  36:	4321      	orrs	r1, r4
+  38:	3201      	adds	r2, #1
+  3a:	3301      	adds	r3, #1
+  3c:	2b27      	cmp	r3, #39	; 0x27
+  3e:	d1e6      	bne.n	e <ah_ecc_encode+0xe>
+  40:	2401      	movs	r4, #1
+  42:	2506      	movs	r5, #6
+  44:	4627      	mov	r7, r4
+  46:	2201      	movs	r2, #1
+  48:	2600      	movs	r6, #0
+  4a:	4214      	tst	r4, r2
+  4c:	d011      	beq.n	72 <ah_ecc_encode+0x72>
+  4e:	1e53      	subs	r3, r2, #1
+  50:	f1c2 0e21 	rsb	lr, r2, #33	; 0x21
+  54:	f1a2 0c21 	sub.w	ip, r2, #33	; 0x21
+  58:	fa20 f303 	lsr.w	r3, r0, r3
+  5c:	fa01 fe0e 	lsl.w	lr, r1, lr
+  60:	ea43 030e 	orr.w	r3, r3, lr
+  64:	fa21 fc0c 	lsr.w	ip, r1, ip
+  68:	ea43 030c 	orr.w	r3, r3, ip
+  6c:	f003 0301 	and.w	r3, r3, #1
+  70:	405e      	eors	r6, r3
+  72:	3201      	adds	r2, #1
+  74:	2a27      	cmp	r2, #39	; 0x27
+  76:	d1e8      	bne.n	4a <ah_ecc_encode+0x4a>
+  78:	b16e      	cbz	r6, 96 <ah_ecc_encode+0x96>
+  7a:	f1a4 0321 	sub.w	r3, r4, #33	; 0x21
+  7e:	f1c4 0621 	rsb	r6, r4, #33	; 0x21
+  82:	1e62      	subs	r2, r4, #1
+  84:	fa07 f303 	lsl.w	r3, r7, r3
+  88:	fa27 f606 	lsr.w	r6, r7, r6
+  8c:	4333      	orrs	r3, r6
+  8e:	fa07 f202 	lsl.w	r2, r7, r2
+  92:	4310      	orrs	r0, r2
+  94:	4319      	orrs	r1, r3
+  96:	3d01      	subs	r5, #1
+  98:	ea4f 0444 	mov.w	r4, r4, lsl #1
+  9c:	d1d3      	bne.n	46 <ah_ecc_encode+0x46>
+  9e:	4603      	mov	r3, r0
+  a0:	460a      	mov	r2, r1
+  a2:	e006      	b.n	b2 <ah_ecc_encode+0xb2>
+  a4:	1e5e      	subs	r6, r3, #1
+  a6:	f142 34ff 	adc.w	r4, r2, #4294967295	; 0xffffffff
+  aa:	f085 0501 	eor.w	r5, r5, #1
+  ae:	4033      	ands	r3, r6
+  b0:	4022      	ands	r2, r4
+  b2:	ea53 0402 	orrs.w	r4, r3, r2
+  b6:	d1f5      	bne.n	a4 <ah_ecc_encode+0xa4>
+  b8:	b10d      	cbz	r5, be <ah_ecc_encode+0xbe>
+  ba:	f041 0140 	orr.w	r1, r1, #64	; 0x40
+  be:	bdf0      	pop	{r4, r5, r6, r7, pc}
+
+Disassembly of section .text.ah_ecc_decode:
+
+00000000 <ah_ecc_decode>:
+   0:	09d9      	lsrs	r1, r3, #7
+   2:	e92d 43f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, lr}
+   6:	d007      	beq.n	18 <ah_ecc_decode+0x18>
+   8:	e9c0 2302 	strd	r2, r3, [r0, #8]
+   c:	2100      	movs	r1, #0
+   e:	2302      	movs	r3, #2
+  10:	6001      	str	r1, [r0, #0]
+  12:	8203      	strh	r3, [r0, #16]
+  14:	e8bd 83f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, pc}
+  18:	2506      	movs	r5, #6
+  1a:	2701      	movs	r7, #1
+  1c:	2601      	movs	r6, #1
+  1e:	f04f 0c00 	mov.w	ip, #0
+  22:	4237      	tst	r7, r6
+  24:	d012      	beq.n	4c <ah_ecc_decode+0x4c>
+  26:	1e74      	subs	r4, r6, #1
+  28:	f1c6 0821 	rsb	r8, r6, #33	; 0x21
+  2c:	f1a6 0e21 	sub.w	lr, r6, #33	; 0x21
+  30:	fa22 f404 	lsr.w	r4, r2, r4
+  34:	fa03 f808 	lsl.w	r8, r3, r8
+  38:	ea44 0408 	orr.w	r4, r4, r8
+  3c:	fa23 fe0e 	lsr.w	lr, r3, lr
+  40:	ea44 040e 	orr.w	r4, r4, lr
+  44:	f004 0401 	and.w	r4, r4, #1
+  48:	ea8c 0c04 	eor.w	ip, ip, r4
+  4c:	3601      	adds	r6, #1
+  4e:	2e27      	cmp	r6, #39	; 0x27
+  50:	d1e7      	bne.n	22 <ah_ecc_decode+0x22>
+  52:	f1bc 0f00 	cmp.w	ip, #0
+  56:	d000      	beq.n	5a <ah_ecc_decode+0x5a>
+  58:	4339      	orrs	r1, r7
+  5a:	3d01      	subs	r5, #1
+  5c:	ea4f 0747 	mov.w	r7, r7, lsl #1
+  60:	d1dc      	bne.n	1c <ah_ecc_decode+0x1c>
+  62:	b2cf      	uxtb	r7, r1
+  64:	462c      	mov	r4, r5
+  66:	4616      	mov	r6, r2
+  68:	469c      	mov	ip, r3
+  6a:	ea56 0e0c 	orrs.w	lr, r6, ip
+  6e:	d10d      	bne.n	8c <ah_ecc_decode+0x8c>
+  70:	2600      	movs	r6, #0
+  72:	2900      	cmp	r1, #0
+  74:	d049      	beq.n	10a <ah_ecc_decode+0x10a>
+  76:	2c01      	cmp	r4, #1
+  78:	d101      	bne.n	7e <ah_ecc_decode+0x7e>
+  7a:	2926      	cmp	r1, #38	; 0x26
+  7c:	d911      	bls.n	a2 <ah_ecc_decode+0xa2>
+  7e:	e9c0 2302 	strd	r2, r3, [r0, #8]
+  82:	2302      	movs	r3, #2
+  84:	6006      	str	r6, [r0, #0]
+  86:	7403      	strb	r3, [r0, #16]
+  88:	7447      	strb	r7, [r0, #17]
+  8a:	e7c3      	b.n	14 <ah_ecc_decode+0x14>
+  8c:	f116 38ff 	adds.w	r8, r6, #4294967295	; 0xffffffff
+  90:	f14c 3eff 	adc.w	lr, ip, #4294967295	; 0xffffffff
+  94:	f084 0401 	eor.w	r4, r4, #1
+  98:	ea06 0608 	and.w	r6, r6, r8
+  9c:	ea0c 0c0e 	and.w	ip, ip, lr
+  a0:	e7e3      	b.n	6a <ah_ecc_decode+0x6a>
+  a2:	f101 3cff 	add.w	ip, r1, #4294967295	; 0xffffffff
+  a6:	f1a1 0621 	sub.w	r6, r1, #33	; 0x21
+  aa:	f1c1 0121 	rsb	r1, r1, #33	; 0x21
+  ae:	fa24 f101 	lsr.w	r1, r4, r1
+  b2:	fa04 f606 	lsl.w	r6, r4, r6
+  b6:	430e      	orrs	r6, r1
+  b8:	fa04 f10c 	lsl.w	r1, r4, ip
+  bc:	404a      	eors	r2, r1
+  be:	4073      	eors	r3, r6
+  c0:	4621      	mov	r1, r4
+  c2:	2601      	movs	r6, #1
+  c4:	f04f 0c00 	mov.w	ip, #0
+  c8:	46b1      	mov	r9, r6
+  ca:	1e74      	subs	r4, r6, #1
+  cc:	4234      	tst	r4, r6
+  ce:	d014      	beq.n	fa <ah_ecc_decode+0xfa>
+  d0:	f1c4 0820 	rsb	r8, r4, #32
+  d4:	f1a6 0e21 	sub.w	lr, r6, #33	; 0x21
+  d8:	fa22 f404 	lsr.w	r4, r2, r4
+  dc:	fa03 f808 	lsl.w	r8, r3, r8
+  e0:	ea44 0408 	orr.w	r4, r4, r8
+  e4:	fa23 fe0e 	lsr.w	lr, r3, lr
+  e8:	ea44 040e 	orr.w	r4, r4, lr
+  ec:	07e4      	lsls	r4, r4, #31
+  ee:	bf44      	itt	mi
+  f0:	fa09 f40c 	lslmi.w	r4, r9, ip
+  f4:	4325      	orrmi	r5, r4
+  f6:	f10c 0c01 	add.w	ip, ip, #1
+  fa:	3601      	adds	r6, #1
+  fc:	2e27      	cmp	r6, #39	; 0x27
+  fe:	d1e4      	bne.n	ca <ah_ecc_decode+0xca>
+ 100:	e9c0 2302 	strd	r2, r3, [r0, #8]
+ 104:	6005      	str	r5, [r0, #0]
+ 106:	7401      	strb	r1, [r0, #16]
+ 108:	e7be      	b.n	88 <ah_ecc_decode+0x88>
+ 10a:	2c01      	cmp	r4, #1
+ 10c:	d1d9      	bne.n	c2 <ah_ecc_decode+0xc2>
+ 10e:	f083 0340 	eor.w	r3, r3, #64	; 0x40
+ 112:	e7d5      	b.n	c0 <ah_ecc_decode+0xc0>
