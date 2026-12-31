@@ -1,0 +1,56 @@
+[
+    {
+        "report_id": 0,
+        "time_ms": 10,
+        "source": "CRC32",
+        "severity": "WARNING",
+        "target": "CPU_STATE",
+        "description": "State integrity violation",
+        "recommended_action": "VERIFY_OR_ROLLBACK"
+    },
+    {
+        "report_id": 1,
+        "time_ms": 20,
+        "source": "SECDED",
+        "severity": "INFO",
+        "target": "0x0",
+        "description": "ECC correction reported",
+        "recommended_action": "LOG_AND_MONITOR"
+    },
+    {
+        "report_id": 2,
+        "time_ms": 30,
+        "source": "SECDED",
+        "severity": "HIGH",
+        "target": "0x0",
+        "description": "Uncorrectable memory error",
+        "recommended_action": "RESTORE_MEMORY"
+    },
+    {
+        "report_id": 3,
+        "time_ms": 40,
+        "source": "DMR",
+        "severity": "HIGH",
+        "target": "Payload",
+        "description": "Redundant outputs disagree",
+        "recommended_action": "REEXECUTE"
+    },
+    {
+        "report_id": 4,
+        "time_ms": 50,
+        "source": "TMR",
+        "severity": "WARNING",
+        "target": "Attitude Control",
+        "description": "Replica disagreement masked",
+        "recommended_action": "VERIFY_REPLICAS"
+    },
+    {
+        "report_id": 5,
+        "time_ms": 85,
+        "source": "WATCHDOG",
+        "severity": "CRITICAL",
+        "target": "Power Management",
+        "description": "Task heartbeat timeout",
+        "recommended_action": "RESTART_TASK"
+    }
+]
