@@ -24,13 +24,30 @@ from adaptive_engine.active_observation import (
 
 def run_v2(
     probability, seed, windows,
-    adaptive=True, probes=False, pooled=False
+    adaptive=True, probes=False, pooled=False,
+    task_probabilities=None
 ):
 
     if windows < 1:
         raise ValueError("Windows must be positive")
 
     tasks = spacecraft_workload()
+
+    task_probabilities = dict(task_probabilities or {})
+
+    known_tasks = {t.name for t in tasks}
+
+    if not set(task_probabilities) <= known_tasks:
+        raise ValueError("Unknown fault injection task")
+
+    if not 0 <= probability <= 1:
+        raise ValueError("Invalid background probability")
+
+    if any(
+        not 0 <= p <= 1
+        for p in task_probabilities.values()
+    ):
+        raise ValueError("Invalid task probability")
     horizon = lcm(*(t.period for t in tasks))
 
     risk = ObservationRiskEstimator()
@@ -124,7 +141,9 @@ def run_v2(
                     task.name,
                     cycle,
                     mode,
-                    probability,
+                    task_probabilities.get(
+                        task.name, probability
+                    ),
                     seed,
                     dmr_attempts=attempts
                 )
@@ -203,6 +222,13 @@ def run_v2(
             t >= 0 for t in controller.last_observed.values()
         ),
         "observed_jobs": totals["observed_jobs"],
+        "final_risk_estimates": {
+            task.name: risk.estimate(
+                "__MISSION__" if pooled else task.name
+            )
+            for task in tasks
+        },
+        "final_configuration": configurations[-1],
         "none_jobs": totals["NONE"],
         "dmr_jobs": totals["DMR"],
         "tmr_jobs": totals["TMR"],
