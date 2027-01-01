@@ -24,7 +24,7 @@ from adaptive_engine.active_observation import (
 
 def run_v2(
     probability, seed, windows,
-    adaptive=True, probes=False
+    adaptive=True, probes=False, pooled=False
 ):
 
     if windows < 1:
@@ -36,6 +36,11 @@ def run_v2(
     risk = ObservationRiskEstimator()
     optimizer = RecoveryAwareOptimizer(tasks)
 
+    if pooled and (not adaptive or probes):
+        raise ValueError(
+            "Use pooled estimation without probes"
+        )
+
     if probes and not adaptive:
         raise ValueError("Probing requires adaptation")
 
@@ -46,7 +51,9 @@ def run_v2(
     feasible_windows = 0
 
     initial = {
-        t.name: risk.estimate(t.name)
+        t.name: risk.estimate(
+                    "__MISSION__" if pooled else t.name
+                )
         for t in tasks
     }
 
@@ -56,7 +63,9 @@ def run_v2(
 
         probabilities = (
             {
-                t.name: risk.estimate(t.name)
+                t.name: risk.estimate(
+                    "__MISSION__" if pooled else t.name
+                )
                 for t in tasks
             }
             if adaptive else initial
@@ -152,7 +161,7 @@ def run_v2(
             if adaptive:
 
                 risk.update(
-                    task.name,
+                    "__MISSION__" if pooled else task.name,
                     mode,
                     releases,
                     detected
@@ -171,7 +180,7 @@ def run_v2(
 
     return {
         "architecture": (
-            "V2_PROBE" if probes else (
+            "V2_POOLED" if pooled else "V2_PROBE" if probes else (
                 "V2_ADAPTIVE" if adaptive else "V2_FIXED"
             )
         ),
