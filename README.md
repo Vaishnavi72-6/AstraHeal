@@ -1,7 +1,23 @@
 # AstraHeal
 
 ## Adaptive Self-Healing Onboard Computing Architecture for Radiation-Induced Faults in Resource-Constrained Spacecraft
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit)](https://astraheal-mission-control.streamlit.app/)
+[![CI](https://github.com/Vaishnavi72-6/AstraHeal/actions/workflows/ci.yml/badge.svg)](https://github.com/Vaishnavi72-6/AstraHeal/actions)
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![Embedded C](https://img.shields.io/badge/Embedded-C-A8B9CC?logo=c)
+![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green)
+![ARM](https://img.shields.io/badge/ARM-Cortex--M4-orange)
+![Z3](https://img.shields.io/badge/Formal_Verification-Z3-purple)
 
+## Live Interactive Demonstration
+
+Explore AstraHeal Mission Control:
+
+**[Launch AstraHeal](https://astraheal-mission-control.streamlit.app/)**
+
+Experiment with radiation-inspired fault injection, memory error correction,
+autonomous recovery, adaptive protection, resource optimization,
+mission telemetry, research benchmarks and formal verification.
 AstraHeal is a research prototype for autonomous fault detection,
 selective recovery and adaptive resource optimization in spacecraft
 onboard computing systems.
