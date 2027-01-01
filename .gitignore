@@ -10,3 +10,15 @@ build/
 .env
 build-arm/
 build-static/
+
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+build-*/
+*.pyc
+*.o
+*.a
+*.elf
+.env
+.streamlit/secrets.toml

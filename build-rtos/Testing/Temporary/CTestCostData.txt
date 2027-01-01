@@ -1,4 +1,0 @@
-embedded_fault_tolerance 2 0.00140008
-embedded_secded 1 0.00510671
-embedded_protected_memory 1 0.00215379
----
