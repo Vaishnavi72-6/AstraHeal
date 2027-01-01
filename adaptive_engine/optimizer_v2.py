@@ -40,7 +40,15 @@ class RecoveryAwareOptimizer:
         if self.horizon > 100000:
             raise ValueError("Hyperperiod too large")
 
-    def optimize(self, probabilities):
+    def optimize(self, probabilities, required_observation=None):
+
+        if (
+            required_observation is not None
+            and required_observation not in {
+                t.name for t in self.tasks
+            }
+        ):
+            raise ValueError("Unknown observation task")
 
         solver = Optimize()
         modes = list(MODES)
@@ -61,6 +69,9 @@ class RecoveryAwareOptimizer:
 
             solver.add(variable >= 0)
             solver.add(variable < len(modes))
+
+            if task.name == required_observation:
+                solver.add(variable != modes.index("NONE"))
 
             p = probabilities.get(task.name, 0.05)
             releases = self.horizon // task.period

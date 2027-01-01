@@ -17,7 +17,15 @@ from benchmarks.bounded_execution import (
 )
 
 
-def run_v2(probability, seed, windows, adaptive=True):
+from adaptive_engine.active_observation import (
+    ActiveObservationController
+)
+
+
+def run_v2(
+    probability, seed, windows,
+    adaptive=True, probes=False
+):
 
     if windows < 1:
         raise ValueError("Windows must be positive")
@@ -28,6 +36,10 @@ def run_v2(probability, seed, windows, adaptive=True):
     risk = ObservationRiskEstimator()
     optimizer = RecoveryAwareOptimizer(tasks)
 
+    if probes and not adaptive:
+        raise ValueError("Probing requires adaptation")
+
+    controller = ActiveObservationController(tasks)
     totals = Counter()
     cpu_reserved = []
     cpu_actual = []
@@ -50,7 +62,17 @@ def run_v2(probability, seed, windows, adaptive=True):
             if adaptive else initial
         )
 
-        plan = optimizer.optimize(probabilities)
+        if probes:
+            plan, probed_task = controller.select_plan(
+                optimizer, probabilities, window
+            )
+
+            totals["probe_windows"] += int(
+                probed_task is not None
+            )
+
+        else:
+            plan = optimizer.optimize(probabilities)
 
         if plan["status"] != "OPTIMAL":
             raise RuntimeError(
@@ -143,11 +165,15 @@ def run_v2(probability, seed, windows, adaptive=True):
 
         cpu_actual.append(actual_percent)
 
+        controller.record(configuration, window)
+
     jobs = totals["jobs"]
 
     return {
         "architecture": (
-            "V2_ADAPTIVE" if adaptive else "V2_FIXED"
+            "V2_PROBE" if probes else (
+                "V2_ADAPTIVE" if adaptive else "V2_FIXED"
+            )
         ),
         "fault_probability": probability,
         "seed": seed,
@@ -162,6 +188,10 @@ def run_v2(probability, seed, windows, adaptive=True):
         "mean_executed_cpu_demand": sum(cpu_actual) / windows,
         "feasible_windows_percent": (
             100 * feasible_windows / windows
+        ),
+        "probe_windows": totals["probe_windows"],
+        "tasks_observed": sum(
+            t >= 0 for t in controller.last_observed.values()
         ),
         "observed_jobs": totals["observed_jobs"],
         "none_jobs": totals["NONE"],
