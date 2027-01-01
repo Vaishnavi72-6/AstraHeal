@@ -14,6 +14,9 @@ from adaptive_engine.optimizer import (
 )
 
 from adaptive_engine.risk import RiskEstimator
+from adaptive_engine.observation_risk import (
+    ObservationRiskEstimator
+)
 
 from benchmarks.baselines import (
     ARCHITECTURES,
@@ -81,10 +84,16 @@ def run_experiment(
     architecture,
     probability,
     seed,
-    windows
+    windows,
+    risk_model="v1"
 ):
 
-    risk = RiskEstimator(alpha=0.3)
+    if risk_model == "v1":
+        risk = RiskEstimator(alpha=0.3)
+    elif risk_model == "v2":
+        risk = ObservationRiskEstimator()
+    else:
+        raise ValueError("Unknown risk model")
 
     totals = Counter()
 
@@ -196,10 +205,22 @@ def run_experiment(
                 protection_counts[mode] += 1
 
             # Normalize observations by task releases.
-            risk.update(
-                task.name,
-                10 * detected_jobs / releases
-            )
+            if risk_model == "v1":
+                risk.update(
+                    task.name,
+                    10 * detected_jobs / releases
+                )
+
+            elif mode in ("NONE", "DMR", "TMR"):
+                risk.update(
+                    task.name,
+                    mode,
+                    releases,
+                    detected_jobs
+                )
+
+            # Checkpoint observations are excluded
+            # until a realistic detection model exists.
 
     jobs = totals["jobs"]
 
