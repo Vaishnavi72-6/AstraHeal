@@ -135,3 +135,24 @@ add_test(
     NAME embedded_autonomous_controller
     COMMAND astraheal_controller_tests
 )
+
+target_sources(astraheal PRIVATE
+    src/ahv2_selector.c
+)
+
+add_executable(astraheal_v2_selector_tests
+    tests/test_ahv2_selector.c
+)
+
+target_compile_options(astraheal_v2_selector_tests PRIVATE
+    -UNDEBUG
+)
+
+target_link_libraries(astraheal_v2_selector_tests PRIVATE
+    astraheal
+)
+
+add_test(
+    NAME embedded_v2_selector
+    COMMAND astraheal_v2_selector_tests
+)
