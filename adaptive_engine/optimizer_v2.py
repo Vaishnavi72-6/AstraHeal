@@ -18,7 +18,8 @@ class RecoveryAwareOptimizer:
         tasks,
         cpu_budget=95,
         memory_budget=2048,
-        energy_budget=100
+        energy_budget=100,
+        minimum_protected=None
     ):
 
         self.tasks = list(tasks)
@@ -28,6 +29,15 @@ class RecoveryAwareOptimizer:
 
         if len({t.name for t in self.tasks}) != len(self.tasks):
             raise ValueError("Duplicate task names")
+
+        self.minimum_protected = set(
+            minimum_protected or []
+        )
+
+        if not self.minimum_protected <= {
+            t.name for t in self.tasks
+        }:
+            raise ValueError("Unknown protected task")
 
         self.cpu_budget = cpu_budget
         self.memory_budget = memory_budget
@@ -69,6 +79,11 @@ class RecoveryAwareOptimizer:
 
             solver.add(variable >= 0)
             solver.add(variable < len(modes))
+
+            if task.name in self.minimum_protected:
+                solver.add(
+                    variable != modes.index("NONE")
+                )
 
             if task.name == required_observation:
                 solver.add(variable != modes.index("NONE"))
