@@ -1,0 +1,33 @@
+CONFIRMATORY EXPERIMENT VALIDATION: PASSED
+Experiments: 120
+Simulated jobs: 116400
+
+PRIMARY OUTCOME
+Fixed mean loss: 1.348866
+Adaptive mean loss: 1.052062
+Relative loss reduction (%): 22.004
+Mean paired improvement: 0.296804
+Approximate 95% confidence interval: (np.float64(0.237723), np.float64(0.355885))
+
+WIN/TIE/LOSS
+Wins: 46
+Ties: 0
+Losses: 14
+
+HOTSPOT COMPARISON
+architecture        V2_ADAPTIVE  V2_FIXED  improvement
+hotspot                                               
+Attitude Control        3.34392   3.34351     -0.00041
+Communication           0.60990   1.18454      0.57464
+Diagnostic Logging      0.28247   0.30515      0.02268
+Payload Processing      0.58041   0.56289     -0.01753
+Power Management        0.91866   1.48784      0.56918
+Thermal Control         0.57701   1.20928      0.63227
+
+SECONDARY METRICS
+              correctness_percent  ...  feasible_windows_percent
+architecture                       ...                          
+V2_ADAPTIVE              92.51031  ...                     100.0
+V2_FIXED                 91.02405  ...                     100.0
+
+[2 rows x 5 columns]

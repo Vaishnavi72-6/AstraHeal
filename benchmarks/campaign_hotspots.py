@@ -12,6 +12,8 @@ def main():
     parser = argparse.ArgumentParser()
 
     parser.add_argument("--seeds", type=int, default=3)
+    parser.add_argument("--seed-start", type=int, default=0)
+    parser.add_argument("--confirmatory", action="store_true")
     parser.add_argument("--windows", type=int, default=10)
 
     parser.add_argument(
@@ -36,6 +38,12 @@ def main():
         (True, False, True)
     ]
 
+    if args.confirmatory:
+        variants = [
+            (False, False, False),
+            (True, False, False)
+        ]
+
     total = len(hotspots) * len(variants) * args.seeds
 
     path = Path(args.output)
@@ -50,7 +58,10 @@ def main():
 
         for hotspot in hotspots:
 
-            for seed in range(args.seeds):
+            for seed in range(
+                args.seed_start,
+                args.seed_start + args.seeds
+            ):
 
                 for adaptive, probes, pooled in variants:
 
