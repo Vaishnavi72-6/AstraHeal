@@ -1,0 +1,39 @@
+EXPERIMENT VALIDATION: PASSED
+Experiments: 72
+Simulated jobs: 69840
+
+PAIRED HOTSPOT COMPARISON:
+           hotspot architecture  fixed_loss  candidate_loss  loss_reduction_percent  wins  ties  losses
+  Attitude Control  V2_ADAPTIVE      3.3196          3.3158                  0.1139     2     0       1
+     Communication  V2_ADAPTIVE      1.0797          0.7753                 28.1986     3     0       0
+Diagnostic Logging  V2_ADAPTIVE      0.3375          0.3598                 -6.6191     1     0       2
+Payload Processing  V2_ADAPTIVE      0.5608          0.5918                 -5.5147     1     0       2
+  Power Management  V2_ADAPTIVE      1.5052          1.1570                 23.1279     3     0       0
+   Thermal Control  V2_ADAPTIVE      1.1313          0.6876                 39.2163     3     0       0
+  Attitude Control     V2_PROBE      3.3196          4.0540                -22.1222     0     0       3
+     Communication     V2_PROBE      1.0797          0.8581                 20.5283     3     0       0
+Diagnostic Logging     V2_PROBE      0.3375          0.3351                  0.7128     2     0       1
+Payload Processing     V2_PROBE      0.5608          0.5612                 -0.0613     2     0       1
+  Power Management     V2_PROBE      1.5052          1.4151                  5.9817     3     0       0
+   Thermal Control     V2_PROBE      1.1313          0.7577                 33.0194     3     0       0
+  Attitude Control    V2_POOLED      3.3196          3.3196                  0.0000     0     3       0
+     Communication    V2_POOLED      1.0797          1.0797                  0.0000     0     3       0
+Diagnostic Logging    V2_POOLED      0.3375          0.3375                  0.0000     0     3       0
+Payload Processing    V2_POOLED      0.5608          0.5608                  0.0000     0     3       0
+  Power Management    V2_POOLED      1.5052          1.5052                  0.0000     0     3       0
+   Thermal Control    V2_POOLED      1.1313          1.1313                  0.0000     0     3       0
+
+OVERALL ARCHITECTURE COMPARISON:
+              correctness_percent  wrong_output_percent  weighted_loss_per_job  tasks_observed  mean_reserved_cpu
+architecture                                                                                                     
+V2_ADAPTIVE               92.0275                1.2715                 1.1479          5.0000            95.0000
+V2_FIXED                  90.9393                1.6495                 1.3223          2.0000            95.0000
+V2_POOLED                 90.9393                1.6495                 1.3223          2.0000            95.0000
+V2_PROBE                  91.6609                1.7239                 1.3302          5.7222            94.5444
+
+TOTAL WINS, TIES AND LOSSES:
+              wins  ties  losses
+architecture                    
+V2_ADAPTIVE     13     0       5
+V2_POOLED        0    18       0
+V2_PROBE        13     0       5

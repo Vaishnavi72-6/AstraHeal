@@ -1,0 +1,171 @@
+
+SCENARIO: UNIFORM_0.00
+  Attitude Control: NONE
+  Power Management: NONE
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 65.0
+Selected policy loss: 0.0
+Fixed policy loss: 0.0
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.01
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 23.9221
+Fixed policy loss: 23.9221
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.05
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 118.0531
+Fixed policy loss: 118.0531
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.10
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 232.2125
+Fixed policy loss: 232.2125
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.20
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 448.85
+Fixed policy loss: 448.85
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.30
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 649.9125
+Fixed policy loss: 649.9125
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.50
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 1005.3125
+Fixed policy loss: 1005.3125
+Expected adaptation benefit: 0.0
+
+SCENARIO: UNIFORM_0.70
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 1298.4125
+Fixed policy loss: 1298.4125
+Expected adaptation benefit: 0.0
+
+SCENARIO: HOTSPOT_Attitude Control
+  Attitude Control: DMR
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 321.9153
+Fixed policy loss: 321.9153
+Expected adaptation benefit: 0.0
+
+SCENARIO: HOTSPOT_Power Management
+  Attitude Control: NONE
+  Power Management: TMR
+  Thermal Control: DMR
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: DMR
+Reserved CPU: 95.0
+Selected policy loss: 82.4466
+Fixed policy loss: 143.1194
+Expected adaptation benefit: 60.6728
+
+SCENARIO: HOTSPOT_Thermal Control
+  Attitude Control: NONE
+  Power Management: DMR
+  Thermal Control: TMR
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: TMR
+Reserved CPU: 95.0
+Selected policy loss: 49.9805
+Fixed policy loss: 110.9221
+Expected adaptation benefit: 60.9417
+
+SCENARIO: HOTSPOT_Communication
+  Attitude Control: NONE
+  Power Management: DMR
+  Thermal Control: NONE
+  Communication: TMR
+  Payload Processing: NONE
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 50.1786
+Fixed policy loss: 110.9221
+Expected adaptation benefit: 60.7436
+
+SCENARIO: HOTSPOT_Payload Processing
+  Attitude Control: NONE
+  Power Management: NONE
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: TMR
+  Diagnostic Logging: NONE
+Reserved CPU: 95.0
+Selected policy loss: 41.2669
+Fixed policy loss: 52.9221
+Expected adaptation benefit: 11.6552
+
+SCENARIO: HOTSPOT_Diagnostic Logging
+  Attitude Control: DMR
+  Power Management: NONE
+  Thermal Control: NONE
+  Communication: NONE
+  Payload Processing: NONE
+  Diagnostic Logging: TMR
+Reserved CPU: 89.0
+Selected policy loss: 28.3578
+Fixed policy loss: 29.7221
+Expected adaptation benefit: 1.3644
+
+Unique policies: 7
+Scenarios: 14

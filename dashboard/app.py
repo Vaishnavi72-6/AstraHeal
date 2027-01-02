@@ -69,7 +69,8 @@ page = st.sidebar.radio(
         "Adaptive Optimizer",
         "Mission Telemetry",
         "Research Benchmarking",
-        "Formal Verification"
+        "Formal Verification",
+        "V2 Research Lab"
     ]
 )
 
@@ -959,6 +960,13 @@ elif page == "Formal Verification":
             "These are abstract model checks, "
             "not complete implementation proofs."
         )
+
+
+elif page == "V2 Research Lab":
+
+    from dashboard.v2 import render_v2
+
+    render_v2()
 
 
 st.sidebar.divider()

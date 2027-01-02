@@ -1,0 +1,9 @@
+PROVED: DMR cannot accept an incorrect output when at least one replica is correct
+PROVED: DMR detects a single incorrect replica
+PROVED: TMR has a correct majority when at least two replicas are correct
+PROVED: TMR cannot have an incorrect majority under the single-replica fault assumption
+PROVED: Bounded DMR retry cannot accept an incorrect output under its fault assumption
+PROVED: Bounded DMR retry succeeds when at least one attempt has two correct replicas
+COUNTEREXAMPLE CONFIRMED: identical corruption can defeat DMR
+
+ALL SIX CONDITIONAL PROPERTIES PROVED

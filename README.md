@@ -150,3 +150,23 @@ Physical radiation testing and hardware validation remain future work.
 Vaishnavi
 
 Electronics and Communication Engineering
+
+## AstraHeal V2 — Research Extension
+
+AstraHeal V2 introduces observation-aware Bayesian fault
+estimation, bounded recovery, reliability-loss-driven SMT
+optimization and an integer-only embedded policy selector.
+
+### Confirmatory Results
+
+- 120 controlled simulation experiments
+- 116,400 simulated computational jobs
+- 22.004% lower modelled weighted loss than fixed protection
+- 46 wins across 60 paired comparisons
+- 100% modelled resource-feasible observation windows
+- 2,682-byte ARM Cortex-M4 selector object-code footprint
+
+Results are specific to the tested synthetic fault model
+and experimental conditions.
+
+[Read the V2 research documentation](docs/research_v2.md)
